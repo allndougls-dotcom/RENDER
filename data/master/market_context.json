@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-12 07:12",
+  "date": "2026-12-15 11:39",
   "sidi_strategy_version": "SIDI_INTRADAY_V2",
-  "spy_price": 705.29,
-  "spy_ma20": 725.29,
-  "spy_ma50": 748.92,
-  "spy_ma200": 733.24,
-  "spy_rsi": 57.3,
-  "spy_return_20d": -6.8457,
+  "spy_price": 697.43,
+  "spy_ma20": 722.45,
+  "spy_ma50": 747.47,
+  "spy_ma200": 733.32,
+  "spy_rsi": 34.6,
+  "spy_return_20d": -7.548,
   "sidi_spy20_gate": true,
-  "spy_vs200": -3.81,
-  "spy_dd52": -9.47,
-  "spy_ma200_slope": 0.584,
+  "spy_vs200": -4.89,
+  "spy_dd52": -10.48,
+  "spy_ma200_slope": 0.55,
   "spy_vol_ratio": 1.31,
-  "vix": 23.25,
+  "vix": 24.61,
   "market_regime": "CORRECCIÓN",
   "regime_color": "#f97316",
   "regime_icon": "🟠",
@@ -20,12 +20,6 @@
   "regime_score": 3,
   "filter_rec": "SIDI_INTRADAY_V2: Fund≥6.5 · DD60≥12% · RSI<40 · MACD↑ · Vol↓ · SPY20≤+1% · Abnormal20≤-10%",
   "history": [
-    {
-      "date": "2025-12-15",
-      "close": 673.46,
-      "ma200": 612.06,
-      "rsi": 64.8
-    },
     {
       "date": "2025-12-16",
       "close": 671.62,
@@ -1519,6 +1513,12 @@
       "close": 705.29,
       "ma200": 733.24,
       "rsi": 57.3
+    },
+    {
+      "date": "2026-12-14",
+      "close": 697.43,
+      "ma200": 733.32,
+      "rsi": 34.6
     }
   ]
 }
