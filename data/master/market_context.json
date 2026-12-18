@@ -1,31 +1,25 @@
 {
-  "date": "2026-12-17 19:15",
+  "date": "2026-12-18 19:12",
   "sidi_strategy_version": "SIDI_INTRADAY_V2",
-  "spy_price": 696.15,
-  "spy_ma20": 718.06,
-  "spy_ma50": 744.09,
-  "spy_ma200": 733.47,
-  "spy_rsi": 38.8,
-  "spy_return_20d": -4.9547,
+  "spy_price": 719.14,
+  "spy_ma20": 717.51,
+  "spy_ma50": 742.93,
+  "spy_ma200": 733.66,
+  "spy_rsi": 45.5,
+  "spy_return_20d": -1.5147,
   "sidi_spy20_gate": true,
-  "spy_vs200": -5.09,
-  "spy_dd52": -10.65,
-  "spy_ma200_slope": 0.503,
-  "spy_vol_ratio": 1.31,
-  "vix": 23.77,
-  "market_regime": "CORRECCIÓN",
-  "regime_color": "#f97316",
-  "regime_icon": "🟠",
-  "regime_desc": "CORRECCIÓN. Régimen descriptivo; SIDI_INTRADAY_V2 usa SPY20 como puerta operativa.",
-  "regime_score": 3,
+  "spy_vs200": -1.98,
+  "spy_dd52": -7.69,
+  "spy_ma200_slope": 0.499,
+  "spy_vol_ratio": 1.37,
+  "vix": 20.38,
+  "market_regime": "LATERAL",
+  "regime_color": "#fbbf24",
+  "regime_icon": "🟡",
+  "regime_desc": "LATERAL. Régimen descriptivo; SIDI_INTRADAY_V2 usa SPY20 como puerta operativa.",
+  "regime_score": 5,
   "filter_rec": "SIDI_INTRADAY_V2: Fund≥6.5 · DD60≥12% · RSI<40 · MACD↑ · Vol↓ · SPY20≤+1% · Abnormal20≤-10%",
   "history": [
-    {
-      "date": "2025-12-18",
-      "close": 669.25,
-      "ma200": 613.54,
-      "rsi": 41.4
-    },
     {
       "date": "2025-12-19",
       "close": 675.32,
@@ -1519,6 +1513,12 @@
       "close": 696.15,
       "ma200": 733.47,
       "rsi": 38.8
+    },
+    {
+      "date": "2026-12-17",
+      "close": 719.14,
+      "ma200": 733.66,
+      "rsi": 45.5
     }
   ]
 }
